@@ -23,7 +23,7 @@ gunicorn==23.0.0
 markdown==3.9
 memcache==0.14.0
 mysql-connector-python==9.4.0
-pg8000==1.31.4
+pg8000==1.31.5
 psutil==7.1.0
 pyjwt==2.10.1
 python-slugify==8.0.4
