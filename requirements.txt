@@ -33,5 +33,5 @@ sqlalchemy==2.0.43
 requests==2.32.5
 redis==6.4.0
 waitress==3.0.2
-weasyprint==66.0
+weasyprint==68.0
 wtforms==3.2.1
